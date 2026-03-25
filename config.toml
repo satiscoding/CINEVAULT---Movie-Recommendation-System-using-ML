@@ -1,0 +1,14 @@
+[theme]
+base = "dark"
+backgroundColor = "#0a0a1a"
+secondaryBackgroundColor = "#1a1a2e"
+primaryColor = "#667eea"
+textColor = "#e0e0ff"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+
+[runner]
+fastReruns = true
